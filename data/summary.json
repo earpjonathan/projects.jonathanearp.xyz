@@ -1,29 +1,29 @@
 {
- "generated": "2026-11-23",
+ "generated": "2026-11-30",
  "window": {
   "first": "2026-08-17",
   "last": "2026-09-02"
  },
  "posts": 126,
- "total_watch_hours": 17678,
- "total_watch_days": 736.6,
- "total_plays": 5719875,
- "total_reach": 3377789,
- "total_likes": 385961,
- "total_shares": 127977,
- "total_saves": 23624,
+ "total_watch_hours": 17681,
+ "total_watch_days": 736.7,
+ "total_plays": 5721013,
+ "total_reach": 3378038,
+ "total_likes": 385691,
+ "total_shares": 127993,
+ "total_saves": 23619,
  "median_plays": 2850,
- "mean_plays": 45396,
+ "mean_plays": 45405,
  "median_watch_hours": 5.5,
  "hit_rate_pct": 4.9,
  "youtube_uploads": 140,
- "total_comments": 929,
+ "total_comments": 930,
  "mean_watch_s": 19.9,
  "share_rate_pct": 2.24,
- "generated_at": "2026-11-23T18:10:52Z",
+ "generated_at": "2026-11-30T19:15:40Z",
  "rates_per_hour": {
-  "total_plays": 8.518,
-  "total_reach": 1.82,
-  "total_shares": 0.147
+  "total_plays": 6.731,
+  "total_reach": 1.473,
+  "total_shares": 0.095
  }
 }
